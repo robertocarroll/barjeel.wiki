@@ -1,5 +1,0 @@
-External exhibitions is an odd one. 
-
-1. It's a "shell" post called "external exhibitions". This makes it show up on the exhibitions layout: http://www.barjeelartfoundation.org/exhibitions/
-2. In the redirect plugin, the url of the post http://www.barjeelartfoundation.org/exhibitions/external-exhibitions/ is redirected to the news theme taxonomy http://www.barjeelartfoundation.org/news-themes/external-exhibition/ so when the user clicks it takes them directly to the correct place. 
-3. If you want external exhibitions to be the latest in the exhibitions list, search for external exhibitions in the WP posts and then change the date of that "shell" post to today's date - or any date later than the latest exhibition. This preserves the accuracy of actual exhibition dates and puts all the shenanigans in the "shell" post (which is already a strange beast). 
